@@ -1,0 +1,8 @@
+node_modules
+dist
+.netlify
+.env
+.DS_Store
+
+# Artefatos temporários do Playwright MCP
+.playwright-mcp/
